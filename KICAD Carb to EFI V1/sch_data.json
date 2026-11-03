@@ -1,0 +1,3120 @@
+[
+    {
+        "sheet_name": "Main Sheet",
+        "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\KICAD Carb to EFI V1.kicad_sch",
+        "paper": {
+            "paper_height": 297,
+            "paper_width": 420
+        },
+        "symbols": [
+            {
+                "reference": "#PWR0101",
+                "x_position": 228.6,
+                "y_position": 276.86,
+                "rotation": 0
+            },
+            {
+                "reference": "H103",
+                "x_position": 215.9,
+                "y_position": 271.78,
+                "rotation": 0
+            },
+            {
+                "reference": "H104",
+                "x_position": 228.6,
+                "y_position": 271.78,
+                "rotation": 0
+            },
+            {
+                "reference": "H102",
+                "x_position": 204.47,
+                "y_position": 271.78,
+                "rotation": 0
+            },
+            {
+                "reference": "H101",
+                "x_position": 193.04,
+                "y_position": 271.78,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": [
+            {
+                "sheet_name": "11_EXT_GP_INPUTS",
+                "sheet_file": "EXT_GP_INPUTS.kicad_sch",
+                "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\EXT_GP_INPUTS.kicad_sch",
+                "x_position": 127,
+                "y_position": 164.4146,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "06_Ignition_Pickups",
+                "sheet_file": "Ignition_Pickups.kicad_sch",
+                "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Ignition_Pickups.kicad_sch",
+                "x_position": 162.56,
+                "y_position": 111.7096,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "04_Connectors",
+                "sheet_file": "Connectors.kicad_sch",
+                "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Connectors.kicad_sch",
+                "x_position": 31.115,
+                "y_position": 216.4846,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "02_MCU",
+                "sheet_file": "MCU.kicad_sch",
+                "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\MCU.kicad_sch",
+                "x_position": 246.38,
+                "y_position": 227.9146,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "07_Analog_Sensors",
+                "sheet_file": "Analog_Sensors.kicad_sch",
+                "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Analog_Sensors.kicad_sch",
+                "x_position": 111.76,
+                "y_position": 239.9796,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "10_EXT_INPUTS",
+                "sheet_file": "EXT_INPUTS.kicad_sch",
+                "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\EXT_INPUTS.kicad_sch",
+                "x_position": 138.43,
+                "y_position": 195.834,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "03_Power",
+                "sheet_file": "Power.kicad_sch",
+                "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Power.kicad_sch",
+                "x_position": 72.39,
+                "y_position": 24.0796,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "08_Lambda_O2",
+                "sheet_file": "Lambda_O2.kicad_sch",
+                "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Lambda_O2.kicad_sch",
+                "x_position": 124.46,
+                "y_position": 62.8146,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "05_Injector_Driver",
+                "sheet_file": "Injector_Driver.kicad_sch",
+                "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Injector_Driver.kicad_sch",
+                "x_position": 125.73,
+                "y_position": 133.9346,
+                "rotation": 0
+            },
+            {
+                "sheet_name": "09_EXT_OUTPUTS_SUPPLIES",
+                "sheet_file": "EXT_OUTPUTS_SUPPLIES.kicad_sch",
+                "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\EXT_OUTPUTS_SUPPLIES.kicad_sch",
+                "x_position": 121.92,
+                "y_position": 99.6446,
+                "rotation": 0
+            }
+        ]
+    },
+    {
+        "sheet_name": "11_EXT_GP_INPUTS",
+        "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\EXT_GP_INPUTS.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "#PWR01108",
+                "x_position": 213.36,
+                "y_position": 58.42,
+                "rotation": 0
+            },
+            {
+                "reference": "C1104",
+                "x_position": 160.02,
+                "y_position": 69.85,
+                "rotation": 0
+            },
+            {
+                "reference": "U1101",
+                "x_position": 82.55,
+                "y_position": 66.04,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01101",
+                "x_position": 102.87,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01112",
+                "x_position": 213.36,
+                "y_position": 88.9,
+                "rotation": 0
+            },
+            {
+                "reference": "R1125",
+                "x_position": 33.02,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "C1103",
+                "x_position": 49.53,
+                "y_position": 68.58,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01121",
+                "x_position": 110.49,
+                "y_position": 173.99,
+                "rotation": 0
+            },
+            {
+                "reference": "R1124",
+                "x_position": 213.36,
+                "y_position": 92.71,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01116",
+                "x_position": 213.36,
+                "y_position": 119.38,
+                "rotation": 0
+            },
+            {
+                "reference": "R1103",
+                "x_position": 33.02,
+                "y_position": 27.94,
+                "rotation": 0
+            },
+            {
+                "reference": "R1111",
+                "x_position": 72.39,
+                "y_position": 53.34,
+                "rotation": 270
+            },
+            {
+                "reference": "R1132",
+                "x_position": 213.36,
+                "y_position": 123.19,
+                "rotation": 0
+            },
+            {
+                "reference": "R1129",
+                "x_position": 33.02,
+                "y_position": 120.65,
+                "rotation": 0
+            },
+            {
+                "reference": "C1102",
+                "x_position": 160.02,
+                "y_position": 38.1,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01105",
+                "x_position": 160.02,
+                "y_position": 44.45,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01113",
+                "x_position": 49.53,
+                "y_position": 106.68,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01118",
+                "x_position": 160.02,
+                "y_position": 137.16,
+                "rotation": 0
+            },
+            {
+                "reference": "U1102",
+                "x_position": 193.04,
+                "y_position": 128.27,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01123",
+                "x_position": 148.59,
+                "y_position": 186.69,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01111",
+                "x_position": 102.87,
+                "y_position": 88.9,
+                "rotation": 0
+            },
+            {
+                "reference": "R1106",
+                "x_position": 213.36,
+                "y_position": 30.48,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01120",
+                "x_position": 148.59,
+                "y_position": 161.29,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01103",
+                "x_position": 252.73,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01102",
+                "x_position": 213.36,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "R1112",
+                "x_position": 182.88,
+                "y_position": 54.61,
+                "rotation": 270
+            },
+            {
+                "reference": "R1113",
+                "x_position": 33.02,
+                "y_position": 58.42,
+                "rotation": 0
+            },
+            {
+                "reference": "U1101",
+                "x_position": 82.55,
+                "y_position": 97.79,
+                "rotation": 0
+            },
+            {
+                "reference": "R1117",
+                "x_position": 33.02,
+                "y_position": 68.58,
+                "rotation": 0
+            },
+            {
+                "reference": "R1110",
+                "x_position": 252.73,
+                "y_position": 40.64,
+                "rotation": 0
+            },
+            {
+                "reference": "R1131",
+                "x_position": 102.87,
+                "y_position": 123.19,
+                "rotation": 0
+            },
+            {
+                "reference": "R1102",
+                "x_position": 182.88,
+                "y_position": 22.86,
+                "rotation": 270
+            },
+            {
+                "reference": "C1105",
+                "x_position": 49.53,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "C1110",
+                "x_position": 125.73,
+                "y_position": 154.94,
+                "rotation": 0
+            },
+            {
+                "reference": "R1104",
+                "x_position": 143.51,
+                "y_position": 27.94,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01109",
+                "x_position": 49.53,
+                "y_position": 74.93,
+                "rotation": 0
+            },
+            {
+                "reference": "R1109",
+                "x_position": 143.51,
+                "y_position": 38.1,
+                "rotation": 0
+            },
+            {
+                "reference": "R1130",
+                "x_position": 143.51,
+                "y_position": 120.65,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01110",
+                "x_position": 160.02,
+                "y_position": 76.2,
+                "rotation": 0
+            },
+            {
+                "reference": "R1133",
+                "x_position": 33.02,
+                "y_position": 130.81,
+                "rotation": 0
+            },
+            {
+                "reference": "R1115",
+                "x_position": 102.87,
+                "y_position": 60.96,
+                "rotation": 0
+            },
+            {
+                "reference": "R1128",
+                "x_position": 184.15,
+                "y_position": 115.57,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR01114",
+                "x_position": 160.02,
+                "y_position": 106.68,
+                "rotation": 0
+            },
+            {
+                "reference": "R1122",
+                "x_position": 143.51,
+                "y_position": 90.17,
+                "rotation": 0
+            },
+            {
+                "reference": "R1120",
+                "x_position": 182.88,
+                "y_position": 85.09,
+                "rotation": 270
+            },
+            {
+                "reference": "U1102",
+                "x_position": 138.43,
+                "y_position": 172.72,
+                "rotation": 90
+            },
+            {
+                "reference": "C1107",
+                "x_position": 49.53,
+                "y_position": 130.81,
+                "rotation": 0
+            },
+            {
+                "reference": "C1111",
+                "x_position": 110.49,
+                "y_position": 180.34,
+                "rotation": 0
+            },
+            {
+                "reference": "R1107",
+                "x_position": 252.73,
+                "y_position": 30.48,
+                "rotation": 0
+            },
+            {
+                "reference": "R1127",
+                "x_position": 73.66,
+                "y_position": 115.57,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR01117",
+                "x_position": 49.53,
+                "y_position": 137.16,
+                "rotation": 0
+            },
+            {
+                "reference": "C1112",
+                "x_position": 125.73,
+                "y_position": 180.34,
+                "rotation": 0
+            },
+            {
+                "reference": "R1116",
+                "x_position": 213.36,
+                "y_position": 62.23,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01107",
+                "x_position": 102.87,
+                "y_position": 57.15,
+                "rotation": 0
+            },
+            {
+                "reference": "U1102",
+                "x_position": 193.04,
+                "y_position": 35.56,
+                "rotation": 0
+            },
+            {
+                "reference": "R1121",
+                "x_position": 33.02,
+                "y_position": 90.17,
+                "rotation": 0
+            },
+            {
+                "reference": "R1119",
+                "x_position": 72.39,
+                "y_position": 85.09,
+                "rotation": 270
+            },
+            {
+                "reference": "C1106",
+                "x_position": 160.02,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01115",
+                "x_position": 102.87,
+                "y_position": 119.38,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01104",
+                "x_position": 49.53,
+                "y_position": 44.45,
+                "rotation": 0
+            },
+            {
+                "reference": "U1101",
+                "x_position": 138.43,
+                "y_position": 147.32,
+                "rotation": 90
+            },
+            {
+                "reference": "R1118",
+                "x_position": 143.51,
+                "y_position": 69.85,
+                "rotation": 0
+            },
+            {
+                "reference": "U1101",
+                "x_position": 82.55,
+                "y_position": 128.27,
+                "rotation": 0
+            },
+            {
+                "reference": "R1134",
+                "x_position": 143.51,
+                "y_position": 130.81,
+                "rotation": 0
+            },
+            {
+                "reference": "C1101",
+                "x_position": 49.53,
+                "y_position": 38.1,
+                "rotation": 0
+            },
+            {
+                "reference": "C1109",
+                "x_position": 110.49,
+                "y_position": 154.94,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01119",
+                "x_position": 110.49,
+                "y_position": 148.59,
+                "rotation": 0
+            },
+            {
+                "reference": "R1114",
+                "x_position": 143.51,
+                "y_position": 59.69,
+                "rotation": 0
+            },
+            {
+                "reference": "R1123",
+                "x_position": 102.87,
+                "y_position": 92.71,
+                "rotation": 0
+            },
+            {
+                "reference": "C1108",
+                "x_position": 160.02,
+                "y_position": 130.81,
+                "rotation": 0
+            },
+            {
+                "reference": "U1102",
+                "x_position": 193.04,
+                "y_position": 97.79,
+                "rotation": 0
+            },
+            {
+                "reference": "U1101",
+                "x_position": 82.55,
+                "y_position": 35.56,
+                "rotation": 0
+            },
+            {
+                "reference": "R1101",
+                "x_position": 72.39,
+                "y_position": 22.86,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR01106",
+                "x_position": 252.73,
+                "y_position": 44.45,
+                "rotation": 0
+            },
+            {
+                "reference": "R1126",
+                "x_position": 143.51,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "R1108",
+                "x_position": 33.02,
+                "y_position": 38.1,
+                "rotation": 0
+            },
+            {
+                "reference": "R1105",
+                "x_position": 102.87,
+                "y_position": 30.48,
+                "rotation": 0
+            },
+            {
+                "reference": "U1102",
+                "x_position": 193.04,
+                "y_position": 67.31,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "06_Ignition_Pickups",
+        "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Ignition_Pickups.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "R602",
+                "x_position": 99.06,
+                "y_position": 76.2,
+                "rotation": 90
+            },
+            {
+                "reference": "C601",
+                "x_position": 102.87,
+                "y_position": 63.5,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0601",
+                "x_position": 142.24,
+                "y_position": 57.15,
+                "rotation": 0
+            },
+            {
+                "reference": "C603",
+                "x_position": 135.89,
+                "y_position": 63.5,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0602",
+                "x_position": 177.8,
+                "y_position": 64.77,
+                "rotation": 0
+            },
+            {
+                "reference": "C602",
+                "x_position": 118.11,
+                "y_position": 63.5,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0604",
+                "x_position": 162.56,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0603",
+                "x_position": 135.89,
+                "y_position": 69.85,
+                "rotation": 0
+            },
+            {
+                "reference": "U601",
+                "x_position": 154.94,
+                "y_position": 55.88,
+                "rotation": 0
+            },
+            {
+                "reference": "C604",
+                "x_position": 115.57,
+                "y_position": 81.28,
+                "rotation": 0
+            },
+            {
+                "reference": "R601",
+                "x_position": 177.8,
+                "y_position": 68.58,
+                "rotation": 0
+            },
+            {
+                "reference": "R603",
+                "x_position": 99.06,
+                "y_position": 86.36,
+                "rotation": 90
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "04_Connectors",
+        "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Connectors.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "U401",
+                "x_position": 242.57,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG0401",
+                "x_position": 259.08,
+                "y_position": 57.15,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0403",
+                "x_position": 246.38,
+                "y_position": 109.22,
+                "rotation": 0
+            },
+            {
+                "reference": "C401",
+                "x_position": 234.95,
+                "y_position": 64.77,
+                "rotation": 0
+            },
+            {
+                "reference": "U402",
+                "x_position": 72.39,
+                "y_position": 120.65,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0404",
+                "x_position": 208.28,
+                "y_position": 116.84,
+                "rotation": 0
+            },
+            {
+                "reference": "C402",
+                "x_position": 255.27,
+                "y_position": 64.77,
+                "rotation": 0
+            },
+            {
+                "reference": "R402",
+                "x_position": 233.68,
+                "y_position": 102.87,
+                "rotation": 0
+            },
+            {
+                "reference": "R403",
+                "x_position": 246.38,
+                "y_position": 102.87,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0402",
+                "x_position": 242.57,
+                "y_position": 90.17,
+                "rotation": 0
+            },
+            {
+                "reference": "J401",
+                "x_position": 208.28,
+                "y_position": 90.17,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0401",
+                "x_position": 255.27,
+                "y_position": 71.12,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG0402",
+                "x_position": 214.63,
+                "y_position": 113.03,
+                "rotation": 0
+            },
+            {
+                "reference": "R401",
+                "x_position": 245.11,
+                "y_position": 58.42,
+                "rotation": 90
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "02_MCU",
+        "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\MCU.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "#PWR0215",
+                "x_position": 262.89,
+                "y_position": 120.65,
+                "rotation": 0
+            },
+            {
+                "reference": "C214",
+                "x_position": 254,
+                "y_position": 152.4,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0208",
+                "x_position": 25.4,
+                "y_position": 45.72,
+                "rotation": 0
+            },
+            {
+                "reference": "R202",
+                "x_position": 90.17,
+                "y_position": 54.61,
+                "rotation": 90
+            },
+            {
+                "reference": "C212",
+                "x_position": 58.42,
+                "y_position": 68.58,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0212",
+                "x_position": 73.66,
+                "y_position": 73.66,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0206",
+                "x_position": 168.91,
+                "y_position": 33.02,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0207",
+                "x_position": 92.71,
+                "y_position": 38.1,
+                "rotation": 0
+            },
+            {
+                "reference": "C210",
+                "x_position": 25.4,
+                "y_position": 52.07,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0213",
+                "x_position": 262.89,
+                "y_position": 91.44,
+                "rotation": 0
+            },
+            {
+                "reference": "C213",
+                "x_position": 73.66,
+                "y_position": 68.58,
+                "rotation": 0
+            },
+            {
+                "reference": "R203",
+                "x_position": 262.89,
+                "y_position": 106.68,
+                "rotation": 0
+            },
+            {
+                "reference": "SW201",
+                "x_position": 207.01,
+                "y_position": 39.37,
+                "rotation": 270
+            },
+            {
+                "reference": "C206",
+                "x_position": 106.68,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "R201",
+                "x_position": 92.71,
+                "y_position": 41.91,
+                "rotation": 0
+            },
+            {
+                "reference": "C202",
+                "x_position": 49.53,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0214",
+                "x_position": 262.89,
+                "y_position": 102.87,
+                "rotation": 0
+            },
+            {
+                "reference": "C209",
+                "x_position": 252.73,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0205",
+                "x_position": 35.56,
+                "y_position": 33.02,
+                "rotation": 0
+            },
+            {
+                "reference": "C208",
+                "x_position": 168.91,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "C203",
+                "x_position": 63.5,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "C204",
+                "x_position": 77.47,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0216",
+                "x_position": 254,
+                "y_position": 157.48,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0204",
+                "x_position": 252.73,
+                "y_position": 30.48,
+                "rotation": 0
+            },
+            {
+                "reference": "C207",
+                "x_position": 153.67,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0203",
+                "x_position": 237.49,
+                "y_position": 20.32,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0202",
+                "x_position": 168.91,
+                "y_position": 20.32,
+                "rotation": 0
+            },
+            {
+                "reference": "C211",
+                "x_position": 40.64,
+                "y_position": 52.07,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0209",
+                "x_position": 237.49,
+                "y_position": 46.99,
+                "rotation": 0
+            },
+            {
+                "reference": "U201",
+                "x_position": 237.49,
+                "y_position": 35.56,
+                "rotation": 0
+            },
+            {
+                "reference": "U202",
+                "x_position": 137.16,
+                "y_position": 105.41,
+                "rotation": 0
+            },
+            {
+                "reference": "C201",
+                "x_position": 35.56,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0217",
+                "x_position": 139.7,
+                "y_position": 179.07,
+                "rotation": 0
+            },
+            {
+                "reference": "C215",
+                "x_position": 269.24,
+                "y_position": 152.4,
+                "rotation": 0
+            },
+            {
+                "reference": "Y201",
+                "x_position": 66.04,
+                "y_position": 62.23,
+                "rotation": 0
+            },
+            {
+                "reference": "J201",
+                "x_position": 260.35,
+                "y_position": 71.12,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0201",
+                "x_position": 119.38,
+                "y_position": 20.32,
+                "rotation": 0
+            },
+            {
+                "reference": "R204",
+                "x_position": 262.89,
+                "y_position": 116.84,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0210",
+                "x_position": 260.35,
+                "y_position": 53.34,
+                "rotation": 0
+            },
+            {
+                "reference": "Y202",
+                "x_position": 261.62,
+                "y_position": 146.05,
+                "rotation": 0
+            },
+            {
+                "reference": "C205",
+                "x_position": 91.44,
+                "y_position": 26.67,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0211",
+                "x_position": 40.64,
+                "y_position": 58.42,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "07_Analog_Sensors",
+        "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Analog_Sensors.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "#PWR0702",
+                "x_position": 138.43,
+                "y_position": 40.64,
+                "rotation": 0
+            },
+            {
+                "reference": "C715",
+                "x_position": 77.47,
+                "y_position": 140.97,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0717",
+                "x_position": 77.47,
+                "y_position": 147.32,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0721",
+                "x_position": 133.35,
+                "y_position": 163.83,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0711",
+                "x_position": 138.43,
+                "y_position": 110.49,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0710",
+                "x_position": 58.42,
+                "y_position": 110.49,
+                "rotation": 0
+            },
+            {
+                "reference": "R724",
+                "x_position": 205.74,
+                "y_position": 97.79,
+                "rotation": 0
+            },
+            {
+                "reference": "R705",
+                "x_position": 123.19,
+                "y_position": 34.29,
+                "rotation": 0
+            },
+            {
+                "reference": "R734",
+                "x_position": 21.59,
+                "y_position": 176.53,
+                "rotation": 0
+            },
+            {
+                "reference": "R711",
+                "x_position": 43.18,
+                "y_position": 58.42,
+                "rotation": 0
+            },
+            {
+                "reference": "R731",
+                "x_position": 21.59,
+                "y_position": 166.37,
+                "rotation": 0
+            },
+            {
+                "reference": "TH701",
+                "x_position": 62.23,
+                "y_position": 130.81,
+                "rotation": 0
+            },
+            {
+                "reference": "C709",
+                "x_position": 220.98,
+                "y_position": 85.09,
+                "rotation": 0
+            },
+            {
+                "reference": "C703",
+                "x_position": 220.98,
+                "y_position": 38.1,
+                "rotation": 0
+            },
+            {
+                "reference": "C713",
+                "x_position": 214.63,
+                "y_position": 128.27,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0703",
+                "x_position": 220.98,
+                "y_position": 44.45,
+                "rotation": 0
+            },
+            {
+                "reference": "R714",
+                "x_position": 205.74,
+                "y_position": 62.23,
+                "rotation": 0
+            },
+            {
+                "reference": "R717",
+                "x_position": 205.74,
+                "y_position": 74.93,
+                "rotation": 0
+            },
+            {
+                "reference": "U701",
+                "x_position": 243.84,
+                "y_position": 105.41,
+                "rotation": 0
+            },
+            {
+                "reference": "R715",
+                "x_position": 43.18,
+                "y_position": 71.12,
+                "rotation": 0
+            },
+            {
+                "reference": "C701",
+                "x_position": 58.42,
+                "y_position": 34.29,
+                "rotation": 0
+            },
+            {
+                "reference": "R702",
+                "x_position": 123.19,
+                "y_position": 24.13,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0705",
+                "x_position": 138.43,
+                "y_position": 64.77,
+                "rotation": 0
+            },
+            {
+                "reference": "R713",
+                "x_position": 261.62,
+                "y_position": 59.69,
+                "rotation": 90
+            },
+            {
+                "reference": "R728",
+                "x_position": 205.74,
+                "y_position": 107.95,
+                "rotation": 0
+            },
+            {
+                "reference": "R725",
+                "x_position": 43.18,
+                "y_position": 104.14,
+                "rotation": 0
+            },
+            {
+                "reference": "R726",
+                "x_position": 123.19,
+                "y_position": 104.14,
+                "rotation": 0
+            },
+            {
+                "reference": "C714",
+                "x_position": 231.14,
+                "y_position": 128.27,
+                "rotation": 0
+            },
+            {
+                "reference": "R730",
+                "x_position": 104.14,
+                "y_position": 140.97,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0701",
+                "x_position": 58.42,
+                "y_position": 40.64,
+                "rotation": 0
+            },
+            {
+                "reference": "R708",
+                "x_position": 43.18,
+                "y_position": 48.26,
+                "rotation": 0
+            },
+            {
+                "reference": "R709",
+                "x_position": 123.19,
+                "y_position": 48.26,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0707",
+                "x_position": 58.42,
+                "y_position": 87.63,
+                "rotation": 0
+            },
+            {
+                "reference": "R718",
+                "x_position": 43.18,
+                "y_position": 81.28,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0708",
+                "x_position": 138.43,
+                "y_position": 87.63,
+                "rotation": 0
+            },
+            {
+                "reference": "R733",
+                "x_position": 133.35,
+                "y_position": 167.64,
+                "rotation": 0
+            },
+            {
+                "reference": "R721",
+                "x_position": 205.74,
+                "y_position": 85.09,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0722",
+                "x_position": 36.83,
+                "y_position": 182.88,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0704",
+                "x_position": 58.42,
+                "y_position": 64.77,
+                "rotation": 0
+            },
+            {
+                "reference": "R729",
+                "x_position": 62.23,
+                "y_position": 140.97,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0723",
+                "x_position": 83.82,
+                "y_position": 182.88,
+                "rotation": 0
+            },
+            {
+                "reference": "R736",
+                "x_position": 133.35,
+                "y_position": 177.8,
+                "rotation": 0
+            },
+            {
+                "reference": "R723",
+                "x_position": 123.19,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "U701",
+                "x_position": 242.57,
+                "y_position": 120.65,
+                "rotation": 90
+            },
+            {
+                "reference": "R727",
+                "x_position": 261.62,
+                "y_position": 105.41,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0719",
+                "x_position": 21.59,
+                "y_position": 162.56,
+                "rotation": 0
+            },
+            {
+                "reference": "C717",
+                "x_position": 36.83,
+                "y_position": 176.53,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0706",
+                "x_position": 220.98,
+                "y_position": 68.58,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0716",
+                "x_position": 252.73,
+                "y_position": 134.62,
+                "rotation": 0
+            },
+            {
+                "reference": "R710",
+                "x_position": 205.74,
+                "y_position": 52.07,
+                "rotation": 0
+            },
+            {
+                "reference": "C716",
+                "x_position": 119.38,
+                "y_position": 140.97,
+                "rotation": 0
+            },
+            {
+                "reference": "U701",
+                "x_position": 243.84,
+                "y_position": 59.69,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0712",
+                "x_position": 220.98,
+                "y_position": 114.3,
+                "rotation": 0
+            },
+            {
+                "reference": "R712",
+                "x_position": 123.19,
+                "y_position": 58.42,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0714",
+                "x_position": 62.23,
+                "y_position": 127,
+                "rotation": 0
+            },
+            {
+                "reference": "C706",
+                "x_position": 220.98,
+                "y_position": 62.23,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0724",
+                "x_position": 148.59,
+                "y_position": 184.15,
+                "rotation": 0
+            },
+            {
+                "reference": "C719",
+                "x_position": 148.59,
+                "y_position": 177.8,
+                "rotation": 0
+            },
+            {
+                "reference": "R719",
+                "x_position": 123.19,
+                "y_position": 81.28,
+                "rotation": 0
+            },
+            {
+                "reference": "C711",
+                "x_position": 138.43,
+                "y_position": 104.14,
+                "rotation": 0
+            },
+            {
+                "reference": "C702",
+                "x_position": 138.43,
+                "y_position": 34.29,
+                "rotation": 0
+            },
+            {
+                "reference": "C705",
+                "x_position": 138.43,
+                "y_position": 58.42,
+                "rotation": 0
+            },
+            {
+                "reference": "R706",
+                "x_position": 261.62,
+                "y_position": 35.56,
+                "rotation": 90
+            },
+            {
+                "reference": "R701",
+                "x_position": 43.18,
+                "y_position": 24.13,
+                "rotation": 0
+            },
+            {
+                "reference": "C710",
+                "x_position": 58.42,
+                "y_position": 104.14,
+                "rotation": 0
+            },
+            {
+                "reference": "R735",
+                "x_position": 68.58,
+                "y_position": 176.53,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0713",
+                "x_position": 214.63,
+                "y_position": 121.92,
+                "rotation": 0
+            },
+            {
+                "reference": "U701",
+                "x_position": 243.84,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "C718",
+                "x_position": 83.82,
+                "y_position": 176.53,
+                "rotation": 0
+            },
+            {
+                "reference": "R704",
+                "x_position": 43.18,
+                "y_position": 34.29,
+                "rotation": 0
+            },
+            {
+                "reference": "R703",
+                "x_position": 205.74,
+                "y_position": 27.94,
+                "rotation": 0
+            },
+            {
+                "reference": "TH702",
+                "x_position": 104.14,
+                "y_position": 130.81,
+                "rotation": 0
+            },
+            {
+                "reference": "C704",
+                "x_position": 58.42,
+                "y_position": 58.42,
+                "rotation": 0
+            },
+            {
+                "reference": "R716",
+                "x_position": 123.19,
+                "y_position": 71.12,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0709",
+                "x_position": 220.98,
+                "y_position": 91.44,
+                "rotation": 0
+            },
+            {
+                "reference": "R722",
+                "x_position": 43.18,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "U701",
+                "x_position": 243.84,
+                "y_position": 35.56,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0715",
+                "x_position": 104.14,
+                "y_position": 127,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0720",
+                "x_position": 68.58,
+                "y_position": 162.56,
+                "rotation": 0
+            },
+            {
+                "reference": "R720",
+                "x_position": 261.62,
+                "y_position": 82.55,
+                "rotation": 90
+            },
+            {
+                "reference": "C712",
+                "x_position": 220.98,
+                "y_position": 107.95,
+                "rotation": 0
+            },
+            {
+                "reference": "C707",
+                "x_position": 58.42,
+                "y_position": 81.28,
+                "rotation": 0
+            },
+            {
+                "reference": "C708",
+                "x_position": 138.43,
+                "y_position": 81.28,
+                "rotation": 0
+            },
+            {
+                "reference": "R707",
+                "x_position": 205.74,
+                "y_position": 38.1,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0718",
+                "x_position": 119.38,
+                "y_position": 147.32,
+                "rotation": 0
+            },
+            {
+                "reference": "R732",
+                "x_position": 68.58,
+                "y_position": 166.37,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "10_EXT_INPUTS",
+        "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\EXT_INPUTS.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "#PWR01002",
+                "x_position": 105.41,
+                "y_position": 36.83,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01018",
+                "x_position": 121.92,
+                "y_position": 109.22,
+                "rotation": 0
+            },
+            {
+                "reference": "R1002",
+                "x_position": 67.31,
+                "y_position": 64.77,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR01030",
+                "x_position": 87.63,
+                "y_position": 165.1,
+                "rotation": 0
+            },
+            {
+                "reference": "R1001",
+                "x_position": 67.31,
+                "y_position": 45.72,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR01025",
+                "x_position": 140.97,
+                "y_position": 144.78,
+                "rotation": 0
+            },
+            {
+                "reference": "C1010",
+                "x_position": 76.2,
+                "y_position": 176.53,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01007",
+                "x_position": 105.41,
+                "y_position": 55.88,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01001",
+                "x_position": 152.4,
+                "y_position": 27.94,
+                "rotation": 0
+            },
+            {
+                "reference": "C1009",
+                "x_position": 76.2,
+                "y_position": 157.48,
+                "rotation": 0
+            },
+            {
+                "reference": "C1001",
+                "x_position": 137.16,
+                "y_position": 34.29,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01022",
+                "x_position": 140.97,
+                "y_position": 134.62,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01015",
+                "x_position": 87.63,
+                "y_position": 92.71,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01031",
+                "x_position": 76.2,
+                "y_position": 180.34,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01027",
+                "x_position": 76.2,
+                "y_position": 161.29,
+                "rotation": 0
+            },
+            {
+                "reference": "C1002",
+                "x_position": 152.4,
+                "y_position": 34.29,
+                "rotation": 0
+            },
+            {
+                "reference": "C1004",
+                "x_position": 76.2,
+                "y_position": 69.85,
+                "rotation": 0
+            },
+            {
+                "reference": "C1008",
+                "x_position": 140.97,
+                "y_position": 140.97,
+                "rotation": 0
+            },
+            {
+                "reference": "D1003",
+                "x_position": 96.52,
+                "y_position": 163.83,
+                "rotation": 0
+            },
+            {
+                "reference": "D1002",
+                "x_position": 96.52,
+                "y_position": 91.44,
+                "rotation": 0
+            },
+            {
+                "reference": "D1001",
+                "x_position": 96.52,
+                "y_position": 38.1,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01013",
+                "x_position": 105.41,
+                "y_position": 90.17,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01017",
+                "x_position": 105.41,
+                "y_position": 109.22,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01003",
+                "x_position": 243.84,
+                "y_position": 36.83,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01023",
+                "x_position": 243.84,
+                "y_position": 138.43,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01021",
+                "x_position": 76.2,
+                "y_position": 127,
+                "rotation": 0
+            },
+            {
+                "reference": "C1006",
+                "x_position": 76.2,
+                "y_position": 104.14,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01008",
+                "x_position": 121.92,
+                "y_position": 55.88,
+                "rotation": 0
+            },
+            {
+                "reference": "U1005",
+                "x_position": 243.84,
+                "y_position": 125.73,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01020",
+                "x_position": 243.84,
+                "y_position": 111.76,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01026",
+                "x_position": 87.63,
+                "y_position": 146.05,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01024",
+                "x_position": 105.41,
+                "y_position": 143.51,
+                "rotation": 0
+            },
+            {
+                "reference": "C1005",
+                "x_position": 140.97,
+                "y_position": 87.63,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01014",
+                "x_position": 140.97,
+                "y_position": 91.44,
+                "rotation": 0
+            },
+            {
+                "reference": "U1002",
+                "x_position": 121.92,
+                "y_position": 101.6,
+                "rotation": 0
+            },
+            {
+                "reference": "D1003",
+                "x_position": 96.52,
+                "y_position": 144.78,
+                "rotation": 0
+            },
+            {
+                "reference": "D1002",
+                "x_position": 96.52,
+                "y_position": 110.49,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01028",
+                "x_position": 105.41,
+                "y_position": 162.56,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01016",
+                "x_position": 76.2,
+                "y_position": 107.95,
+                "rotation": 0
+            },
+            {
+                "reference": "U1003",
+                "x_position": 121.92,
+                "y_position": 154.94,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01005",
+                "x_position": 152.4,
+                "y_position": 40.64,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01012",
+                "x_position": 140.97,
+                "y_position": 81.28,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01010",
+                "x_position": 243.84,
+                "y_position": 63.5,
+                "rotation": 0
+            },
+            {
+                "reference": "U1001",
+                "x_position": 121.92,
+                "y_position": 48.26,
+                "rotation": 0
+            },
+            {
+                "reference": "R1006",
+                "x_position": 67.31,
+                "y_position": 171.45,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR01029",
+                "x_position": 121.92,
+                "y_position": 162.56,
+                "rotation": 0
+            },
+            {
+                "reference": "R1005",
+                "x_position": 67.31,
+                "y_position": 152.4,
+                "rotation": 270
+            },
+            {
+                "reference": "C1007",
+                "x_position": 76.2,
+                "y_position": 123.19,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01004",
+                "x_position": 87.63,
+                "y_position": 39.37,
+                "rotation": 0
+            },
+            {
+                "reference": "R1003",
+                "x_position": 67.31,
+                "y_position": 99.06,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR01019",
+                "x_position": 87.63,
+                "y_position": 111.76,
+                "rotation": 0
+            },
+            {
+                "reference": "U1004",
+                "x_position": 243.84,
+                "y_position": 50.8,
+                "rotation": 0
+            },
+            {
+                "reference": "D1001",
+                "x_position": 96.52,
+                "y_position": 57.15,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01006",
+                "x_position": 76.2,
+                "y_position": 54.61,
+                "rotation": 0
+            },
+            {
+                "reference": "R1004",
+                "x_position": 67.31,
+                "y_position": 118.11,
+                "rotation": 270
+            },
+            {
+                "reference": "C1003",
+                "x_position": 76.2,
+                "y_position": 50.8,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01009",
+                "x_position": 87.63,
+                "y_position": 58.42,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR01011",
+                "x_position": 76.2,
+                "y_position": 73.66,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "03_Power",
+        "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Power.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "U303",
+                "x_position": 83.82,
+                "y_position": 142.24,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0317",
+                "x_position": 273.05,
+                "y_position": 125.73,
+                "rotation": 0
+            },
+            {
+                "reference": "D303",
+                "x_position": 203.2,
+                "y_position": 43.18,
+                "rotation": 90
+            },
+            {
+                "reference": "C306",
+                "x_position": 233.68,
+                "y_position": 85.09,
+                "rotation": 0
+            },
+            {
+                "reference": "C314",
+                "x_position": 67.31,
+                "y_position": 148.59,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0301",
+                "x_position": 41.91,
+                "y_position": 27.94,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0309",
+                "x_position": 199.39,
+                "y_position": 78.74,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0302",
+                "x_position": 203.2,
+                "y_position": 29.21,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0318",
+                "x_position": 273.05,
+                "y_position": 144.78,
+                "rotation": 0
+            },
+            {
+                "reference": "R311",
+                "x_position": 113.03,
+                "y_position": 154.94,
+                "rotation": 0
+            },
+            {
+                "reference": "R310",
+                "x_position": 185.42,
+                "y_position": 134.62,
+                "rotation": 0
+            },
+            {
+                "reference": "C307",
+                "x_position": 248.92,
+                "y_position": 85.09,
+                "rotation": 0
+            },
+            {
+                "reference": "F301",
+                "x_position": 53.34,
+                "y_position": 31.75,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0314",
+                "x_position": 231.14,
+                "y_position": 123.19,
+                "rotation": 0
+            },
+            {
+                "reference": "C310",
+                "x_position": 129.54,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "R308",
+                "x_position": 113.03,
+                "y_position": 144.78,
+                "rotation": 0
+            },
+            {
+                "reference": "C317",
+                "x_position": 273.05,
+                "y_position": 135.89,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0319",
+                "x_position": 129.54,
+                "y_position": 162.56,
+                "rotation": 0
+            },
+            {
+                "reference": "C305",
+                "x_position": 199.39,
+                "y_position": 85.09,
+                "rotation": 0
+            },
+            {
+                "reference": "Q301",
+                "x_position": 82.55,
+                "y_position": 34.29,
+                "rotation": 90
+            },
+            {
+                "reference": "C311",
+                "x_position": 146.05,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "C312",
+                "x_position": 161.29,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "C309",
+                "x_position": 50.8,
+                "y_position": 91.44,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0316",
+                "x_position": 129.54,
+                "y_position": 138.43,
+                "rotation": 0
+            },
+            {
+                "reference": "R306",
+                "x_position": 111.76,
+                "y_position": 99.06,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0306",
+                "x_position": 233.68,
+                "y_position": 50.8,
+                "rotation": 0
+            },
+            {
+                "reference": "U302",
+                "x_position": 220.98,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "C304",
+                "x_position": 91.44,
+                "y_position": 74.93,
+                "rotation": 0
+            },
+            {
+                "reference": "C316",
+                "x_position": 256.54,
+                "y_position": 135.89,
+                "rotation": 0
+            },
+            {
+                "reference": "C301",
+                "x_position": 134.62,
+                "y_position": 40.64,
+                "rotation": 0
+            },
+            {
+                "reference": "R303",
+                "x_position": 233.68,
+                "y_position": 34.29,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0303",
+                "x_position": 218.44,
+                "y_position": 29.21,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG0304",
+                "x_position": 123.19,
+                "y_position": 138.43,
+                "rotation": 0
+            },
+            {
+                "reference": "C315",
+                "x_position": 129.54,
+                "y_position": 149.86,
+                "rotation": 0
+            },
+            {
+                "reference": "C302",
+                "x_position": 106.68,
+                "y_position": 41.91,
+                "rotation": 0
+            },
+            {
+                "reference": "C313",
+                "x_position": 52.07,
+                "y_position": 148.59,
+                "rotation": 0
+            },
+            {
+                "reference": "C303",
+                "x_position": 120.65,
+                "y_position": 41.91,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG0303",
+                "x_position": 156.21,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "D301",
+                "x_position": 91.44,
+                "y_position": 36.83,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR0304",
+                "x_position": 233.68,
+                "y_position": 29.21,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0311",
+                "x_position": 248.92,
+                "y_position": 78.74,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0305",
+                "x_position": 134.62,
+                "y_position": 30.48,
+                "rotation": 0
+            },
+            {
+                "reference": "R304",
+                "x_position": 82.55,
+                "y_position": 46.99,
+                "rotation": 0
+            },
+            {
+                "reference": "L301",
+                "x_position": 104.14,
+                "y_position": 83.82,
+                "rotation": 90
+            },
+            {
+                "reference": "D305",
+                "x_position": 233.68,
+                "y_position": 43.18,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0312",
+                "x_position": 248.92,
+                "y_position": 92.71,
+                "rotation": 0
+            },
+            {
+                "reference": "D304",
+                "x_position": 218.44,
+                "y_position": 43.18,
+                "rotation": 90
+            },
+            {
+                "reference": "L302",
+                "x_position": 106.68,
+                "y_position": 139.7,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0310",
+                "x_position": 209.55,
+                "y_position": 78.74,
+                "rotation": 0
+            },
+            {
+                "reference": "R307",
+                "x_position": 185.42,
+                "y_position": 124.46,
+                "rotation": 0
+            },
+            {
+                "reference": "U304",
+                "x_position": 215.9,
+                "y_position": 132.08,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG0301",
+                "x_position": 45.72,
+                "y_position": 30.48,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0308",
+                "x_position": 35.56,
+                "y_position": 78.74,
+                "rotation": 0
+            },
+            {
+                "reference": "R301",
+                "x_position": 203.2,
+                "y_position": 34.29,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0315",
+                "x_position": 52.07,
+                "y_position": 138.43,
+                "rotation": 0
+            },
+            {
+                "reference": "#FLG0302",
+                "x_position": 127,
+                "y_position": 30.48,
+                "rotation": 0
+            },
+            {
+                "reference": "R309",
+                "x_position": 231.14,
+                "y_position": 132.08,
+                "rotation": 0
+            },
+            {
+                "reference": "U301",
+                "x_position": 72.39,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "R305",
+                "x_position": 111.76,
+                "y_position": 88.9,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0307",
+                "x_position": 134.62,
+                "y_position": 53.34,
+                "rotation": 0
+            },
+            {
+                "reference": "R302",
+                "x_position": 218.44,
+                "y_position": 34.29,
+                "rotation": 0
+            },
+            {
+                "reference": "D302",
+                "x_position": 64.77,
+                "y_position": 41.91,
+                "rotation": 90
+            },
+            {
+                "reference": "C308",
+                "x_position": 35.56,
+                "y_position": 91.44,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0313",
+                "x_position": 161.29,
+                "y_position": 105.41,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "08_Lambda_O2",
+        "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Lambda_O2.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "#PWR0807",
+                "x_position": 86.36,
+                "y_position": 67.31,
+                "rotation": 0
+            },
+            {
+                "reference": "C806",
+                "x_position": 86.36,
+                "y_position": 64.77,
+                "rotation": 0
+            },
+            {
+                "reference": "R823",
+                "x_position": 190.5,
+                "y_position": 109.22,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0814",
+                "x_position": 218.44,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "R809",
+                "x_position": 34.29,
+                "y_position": 58.42,
+                "rotation": 0
+            },
+            {
+                "reference": "U801",
+                "x_position": 142.24,
+                "y_position": 73.66,
+                "rotation": 0
+            },
+            {
+                "reference": "R819",
+                "x_position": 190.5,
+                "y_position": 99.06,
+                "rotation": 90
+            },
+            {
+                "reference": "C804",
+                "x_position": 82.55,
+                "y_position": 43.18,
+                "rotation": 0
+            },
+            {
+                "reference": "C811",
+                "x_position": 45.72,
+                "y_position": 85.09,
+                "rotation": 0
+            },
+            {
+                "reference": "R803",
+                "x_position": 190.5,
+                "y_position": 33.02,
+                "rotation": 90
+            },
+            {
+                "reference": "U801",
+                "x_position": 120.65,
+                "y_position": 156.21,
+                "rotation": 0
+            },
+            {
+                "reference": "R801",
+                "x_position": 161.29,
+                "y_position": 27.94,
+                "rotation": 90
+            },
+            {
+                "reference": "C805",
+                "x_position": 74.93,
+                "y_position": 57.15,
+                "rotation": 90
+            },
+            {
+                "reference": "R818",
+                "x_position": 175.26,
+                "y_position": 96.52,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0811",
+                "x_position": 45.72,
+                "y_position": 87.63,
+                "rotation": 0
+            },
+            {
+                "reference": "Q801",
+                "x_position": 100.33,
+                "y_position": 97.79,
+                "rotation": 0
+            },
+            {
+                "reference": "C817",
+                "x_position": 36.83,
+                "y_position": 177.8,
+                "rotation": 0
+            },
+            {
+                "reference": "C818",
+                "x_position": 52.07,
+                "y_position": 177.8,
+                "rotation": 0
+            },
+            {
+                "reference": "R807",
+                "x_position": 189.23,
+                "y_position": 54.61,
+                "rotation": 0
+            },
+            {
+                "reference": "R808",
+                "x_position": 97.79,
+                "y_position": 57.15,
+                "rotation": 90
+            },
+            {
+                "reference": "C815",
+                "x_position": 45.72,
+                "y_position": 107.95,
+                "rotation": 0
+            },
+            {
+                "reference": "R820",
+                "x_position": 175.26,
+                "y_position": 101.6,
+                "rotation": 90
+            },
+            {
+                "reference": "C802",
+                "x_position": 199.39,
+                "y_position": 27.94,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0812",
+                "x_position": 236.22,
+                "y_position": 95.25,
+                "rotation": 0
+            },
+            {
+                "reference": "R816",
+                "x_position": 223.52,
+                "y_position": 86.36,
+                "rotation": 90
+            },
+            {
+                "reference": "C807",
+                "x_position": 57.15,
+                "y_position": 67.31,
+                "rotation": 0
+            },
+            {
+                "reference": "R805",
+                "x_position": 116.84,
+                "y_position": 45.72,
+                "rotation": 0
+            },
+            {
+                "reference": "R804",
+                "x_position": 69.85,
+                "y_position": 38.1,
+                "rotation": 90
+            },
+            {
+                "reference": "Q802",
+                "x_position": 100.33,
+                "y_position": 121.92,
+                "rotation": 0
+            },
+            {
+                "reference": "R814",
+                "x_position": 121.92,
+                "y_position": 74.93,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0803",
+                "x_position": 82.55,
+                "y_position": 46.99,
+                "rotation": 0
+            },
+            {
+                "reference": "C821",
+                "x_position": 97.79,
+                "y_position": 177.8,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0805",
+                "x_position": 189.23,
+                "y_position": 50.8,
+                "rotation": 0
+            },
+            {
+                "reference": "C803",
+                "x_position": 213.36,
+                "y_position": 33.02,
+                "rotation": 90
+            },
+            {
+                "reference": "C813",
+                "x_position": 45.72,
+                "y_position": 96.52,
+                "rotation": 0
+            },
+            {
+                "reference": "R806",
+                "x_position": 34.29,
+                "y_position": 48.26,
+                "rotation": 0
+            },
+            {
+                "reference": "C810",
+                "x_position": 161.29,
+                "y_position": 78.74,
+                "rotation": 0
+            },
+            {
+                "reference": "C809",
+                "x_position": 57.15,
+                "y_position": 74.93,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0820",
+                "x_position": 97.79,
+                "y_position": 171.45,
+                "rotation": 0
+            },
+            {
+                "reference": "C808",
+                "x_position": 161.29,
+                "y_position": 67.31,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0806",
+                "x_position": 34.29,
+                "y_position": 62.23,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0815",
+                "x_position": 97.79,
+                "y_position": 102.87,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0813",
+                "x_position": 45.72,
+                "y_position": 99.06,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0802",
+                "x_position": 34.29,
+                "y_position": 44.45,
+                "rotation": 0
+            },
+            {
+                "reference": "C820",
+                "x_position": 82.55,
+                "y_position": 177.8,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0817",
+                "x_position": 45.72,
+                "y_position": 120.65,
+                "rotation": 0
+            },
+            {
+                "reference": "C816",
+                "x_position": 45.72,
+                "y_position": 118.11,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0818",
+                "x_position": 97.79,
+                "y_position": 127,
+                "rotation": 0
+            },
+            {
+                "reference": "R802",
+                "x_position": 167.64,
+                "y_position": 33.02,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0819",
+                "x_position": 36.83,
+                "y_position": 160.02,
+                "rotation": 0
+            },
+            {
+                "reference": "C812",
+                "x_position": 236.22,
+                "y_position": 91.44,
+                "rotation": 0
+            },
+            {
+                "reference": "R821",
+                "x_position": 190.5,
+                "y_position": 104.14,
+                "rotation": 90
+            },
+            {
+                "reference": "R811",
+                "x_position": 189.23,
+                "y_position": 64.77,
+                "rotation": 0
+            },
+            {
+                "reference": "R813",
+                "x_position": 111.76,
+                "y_position": 69.85,
+                "rotation": 90
+            },
+            {
+                "reference": "C819",
+                "x_position": 67.31,
+                "y_position": 177.8,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0810",
+                "x_position": 161.29,
+                "y_position": 81.28,
+                "rotation": 0
+            },
+            {
+                "reference": "R815",
+                "x_position": 121.92,
+                "y_position": 82.55,
+                "rotation": 90
+            },
+            {
+                "reference": "R810",
+                "x_position": 57.15,
+                "y_position": 60.96,
+                "rotation": 0
+            },
+            {
+                "reference": "R822",
+                "x_position": 175.26,
+                "y_position": 106.68,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0808",
+                "x_position": 189.23,
+                "y_position": 68.58,
+                "rotation": 0
+            },
+            {
+                "reference": "R824",
+                "x_position": 113.03,
+                "y_position": 114.3,
+                "rotation": 270
+            },
+            {
+                "reference": "#PWR0816",
+                "x_position": 45.72,
+                "y_position": 110.49,
+                "rotation": 0
+            },
+            {
+                "reference": "R812",
+                "x_position": 121.92,
+                "y_position": 66.04,
+                "rotation": 90
+            },
+            {
+                "reference": "R817",
+                "x_position": 113.03,
+                "y_position": 91.44,
+                "rotation": 270
+            },
+            {
+                "reference": "C814",
+                "x_position": 218.44,
+                "y_position": 96.52,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0804",
+                "x_position": 116.84,
+                "y_position": 48.26,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0809",
+                "x_position": 57.15,
+                "y_position": 77.47,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0801",
+                "x_position": 63.5,
+                "y_position": 35.56,
+                "rotation": 0
+            },
+            {
+                "reference": "C801",
+                "x_position": 175.26,
+                "y_position": 27.94,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0821",
+                "x_position": 134.62,
+                "y_position": 185.42,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "05_Injector_Driver",
+        "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\Injector_Driver.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "U501",
+                "x_position": 156.21,
+                "y_position": 132.08,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0505",
+                "x_position": 168.91,
+                "y_position": 140.97,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0503",
+                "x_position": 135.89,
+                "y_position": 130.81,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0502",
+                "x_position": 120.65,
+                "y_position": 118.11,
+                "rotation": 0
+            },
+            {
+                "reference": "C506",
+                "x_position": 135.89,
+                "y_position": 124.46,
+                "rotation": 0
+            },
+            {
+                "reference": "C502",
+                "x_position": 160.02,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "C503",
+                "x_position": 175.26,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "C501",
+                "x_position": 144.78,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "C507",
+                "x_position": 143.51,
+                "y_position": 143.51,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0501",
+                "x_position": 190.5,
+                "y_position": 90.17,
+                "rotation": 0
+            },
+            {
+                "reference": "U501",
+                "x_position": 123.19,
+                "y_position": 71.12,
+                "rotation": 0
+            },
+            {
+                "reference": "C505",
+                "x_position": 120.65,
+                "y_position": 124.46,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0506",
+                "x_position": 143.51,
+                "y_position": 147.32,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0504",
+                "x_position": 143.51,
+                "y_position": 137.16,
+                "rotation": 0
+            },
+            {
+                "reference": "C504",
+                "x_position": 190.5,
+                "y_position": 82.55,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": []
+    },
+    {
+        "sheet_name": "09_EXT_OUTPUTS_SUPPLIES",
+        "sheet_path": "C:\\Users\\leona\\OneDrive\\Personal projects\\EE\\PCBs\\Automotive PCBs\\Carburetor to EFI motorcycle ECU\\KICAD Carb to EFI V1\\EXT_OUTPUTS_SUPPLIES.kicad_sch",
+        "paper": {
+            "paper_height": 210,
+            "paper_width": 297
+        },
+        "symbols": [
+            {
+                "reference": "#PWR0915",
+                "x_position": 60.96,
+                "y_position": 152.4,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0908",
+                "x_position": 180.34,
+                "y_position": 86.36,
+                "rotation": 0
+            },
+            {
+                "reference": "R908",
+                "x_position": 114.3,
+                "y_position": 101.6,
+                "rotation": 0
+            },
+            {
+                "reference": "R901",
+                "x_position": 184.15,
+                "y_position": 31.75,
+                "rotation": 0
+            },
+            {
+                "reference": "R909",
+                "x_position": 60.96,
+                "y_position": 127,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0911",
+                "x_position": 123.19,
+                "y_position": 107.95,
+                "rotation": 0
+            },
+            {
+                "reference": "R911",
+                "x_position": 41.91,
+                "y_position": 138.43,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0902",
+                "x_position": 205.74,
+                "y_position": 34.29,
+                "rotation": 0
+            },
+            {
+                "reference": "C905",
+                "x_position": 196.85,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "Q904",
+                "x_position": 120.65,
+                "y_position": 138.43,
+                "rotation": 0
+            },
+            {
+                "reference": "R910",
+                "x_position": 123.19,
+                "y_position": 127,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0907",
+                "x_position": 123.19,
+                "y_position": 78.74,
+                "rotation": 0
+            },
+            {
+                "reference": "R914",
+                "x_position": 114.3,
+                "y_position": 146.05,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0909",
+                "x_position": 196.85,
+                "y_position": 100.33,
+                "rotation": 0
+            },
+            {
+                "reference": "Q903",
+                "x_position": 120.65,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "R913",
+                "x_position": 52.07,
+                "y_position": 146.05,
+                "rotation": 0
+            },
+            {
+                "reference": "R904",
+                "x_position": 123.19,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "R907",
+                "x_position": 52.07,
+                "y_position": 101.6,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0914",
+                "x_position": 241.3,
+                "y_position": 137.16,
+                "rotation": 0
+            },
+            {
+                "reference": "C904",
+                "x_position": 180.34,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "R906",
+                "x_position": 104.14,
+                "y_position": 93.98,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0903",
+                "x_position": 102.87,
+                "y_position": 36.83,
+                "rotation": 0
+            },
+            {
+                "reference": "D901",
+                "x_position": 254,
+                "y_position": 82.55,
+                "rotation": 270
+            },
+            {
+                "reference": "Q901",
+                "x_position": 58.42,
+                "y_position": 93.98,
+                "rotation": 0
+            },
+            {
+                "reference": "R912",
+                "x_position": 104.14,
+                "y_position": 138.43,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0916",
+                "x_position": 123.19,
+                "y_position": 152.4,
+                "rotation": 0
+            },
+            {
+                "reference": "U902",
+                "x_position": 237.49,
+                "y_position": 111.76,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0913",
+                "x_position": 123.19,
+                "y_position": 123.19,
+                "rotation": 0
+            },
+            {
+                "reference": "C903",
+                "x_position": 132.08,
+                "y_position": 43.18,
+                "rotation": 0
+            },
+            {
+                "reference": "R902",
+                "x_position": 179.07,
+                "y_position": 48.26,
+                "rotation": 0
+            },
+            {
+                "reference": "R903",
+                "x_position": 60.96,
+                "y_position": 82.55,
+                "rotation": 0
+            },
+            {
+                "reference": "R905",
+                "x_position": 41.91,
+                "y_position": 93.98,
+                "rotation": 90
+            },
+            {
+                "reference": "#PWR0910",
+                "x_position": 60.96,
+                "y_position": 107.95,
+                "rotation": 0
+            },
+            {
+                "reference": "U901",
+                "x_position": 166.37,
+                "y_position": 40.64,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0912",
+                "x_position": 60.96,
+                "y_position": 123.19,
+                "rotation": 0
+            },
+            {
+                "reference": "Q902",
+                "x_position": 58.42,
+                "y_position": 138.43,
+                "rotation": 0
+            },
+            {
+                "reference": "C901",
+                "x_position": 102.87,
+                "y_position": 43.18,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0901",
+                "x_position": 184.15,
+                "y_position": 27.94,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0905",
+                "x_position": 179.07,
+                "y_position": 54.61,
+                "rotation": 0
+            },
+            {
+                "reference": "C902",
+                "x_position": 116.84,
+                "y_position": 43.18,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0906",
+                "x_position": 60.96,
+                "y_position": 78.74,
+                "rotation": 0
+            },
+            {
+                "reference": "#PWR0904",
+                "x_position": 132.08,
+                "y_position": 49.53,
+                "rotation": 0
+            }
+        ],
+        "sheet_files": []
+    }
+]

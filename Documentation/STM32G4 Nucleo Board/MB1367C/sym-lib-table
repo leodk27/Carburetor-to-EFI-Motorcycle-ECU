@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 0)
+  (lib (name "mb1367-altium-import")(type "KiCad")(uri "${KIPRJMOD}/mb1367-altium-import.kicad_sym")(options "")(descr ""))
+)

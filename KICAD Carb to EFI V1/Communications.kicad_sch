@@ -1,0 +1,15 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "f39db20d-fe36-4815-9464-a5375814e6a0")
+	(paper "A4")
+	(title_block
+		(title "Carb to EFI V1")
+		(date "2026-10-06")
+		(rev "01")
+		(company "KES - Kwas Engineering Solutions")
+		(comment 1 "Author: Leonardo D. Kwasnik")
+	)
+	(lib_symbols)
+)
