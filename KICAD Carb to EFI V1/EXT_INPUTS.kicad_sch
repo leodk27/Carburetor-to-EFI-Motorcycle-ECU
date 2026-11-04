@@ -12,7 +12,382 @@
 		(comment 1 "Author: Leonardo D. Kwasnik")
 	)
 	(lib_symbols
-		(symbol "CUSTOM_Library:74LVC2G17_Smp."
+		(symbol "Project Symbol Libary:+3V3"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Project Symbol Libary:+5V"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Project Symbol Libary:+BATT"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "+BATT"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+BATT\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power battery"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "+BATT_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+BATT_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Project Symbol Libary:74LVC2G17_Smp."
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -220,7 +595,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CUSTOM_Library:BAT54BRW"
+		(symbol "Project Symbol Libary:BAT54BRW"
 			(pin_names
 				(offset 0)
 			)
@@ -616,389 +991,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "C_1"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Dielectric" ""
-				(at -2.54 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Voltage" ""
-				(at -2.54 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Type" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Tolerance" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "C_1_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "C_2"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "MPN" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Dielectric" ""
-				(at -2.54 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Voltage" ""
-				(at -2.54 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Type" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Tolerance" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "LCSC" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "C_2_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_2_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "ExtraGoodGenerics:C"
+		(symbol "Project Symbol Libary:C"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1189,7 +1182,490 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ExtraGoodGenerics:R"
+		(symbol "Project Symbol Libary:C_1"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Dielectric" ""
+				(at -2.54 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" ""
+				(at -2.54 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Type" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Tolerance" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_1_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Project Symbol Libary:C_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "MPN" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Dielectric" ""
+				(at -2.54 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Voltage" ""
+				(at -2.54 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Type" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Tolerance" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_2_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_2_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Project Symbol Libary:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Project Symbol Libary:R"
 			(pin_numbers
 				(hide yes)
 			)
@@ -1357,7 +1833,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Power_Protection:SRV05-4"
+		(symbol "Project Symbol Libary:SRV05-4"
 			(pin_names
 				(offset 0)
 			)
@@ -1965,482 +2441,6 @@
 						)
 					)
 					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+3V3"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "+3V3"
-				(at 0 3.556 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3V3\""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "+3V3_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3V3_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+5V"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+BATT"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "+BATT"
-				(at 0 3.556 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+BATT\""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power battery"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "+BATT_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+BATT_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:GND"
-			(power)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "#PWR"
-				(at 0 -6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Value" "GND"
-				(at 0 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "GND_0_1"
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "GND_1_1"
-				(pin power_in line
-					(at 0 0 270)
-					(length 0)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3761,7 +3761,7 @@
 		(uuid "fd7d33ea-59e8-410c-a97d-0d18333120c4")
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "Project Symbol Libary:+5V")
 		(at 105.41 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3827,7 +3827,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 121.92 109.22 0)
 		(mirror y)
 		(unit 1)
@@ -3895,7 +3895,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ExtraGoodGenerics:R")
+		(lib_id "Project Symbol Libary:R")
 		(at 67.31 64.77 270)
 		(mirror x)
 		(unit 1)
@@ -3920,7 +3920,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:R_0603_1608Metric"
 			(at 67.31 66.548 90)
 			(effects
 				(font
@@ -4007,7 +4007,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 87.63 165.1 0)
 		(mirror y)
 		(unit 1)
@@ -4075,7 +4075,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ExtraGoodGenerics:R")
+		(lib_id "Project Symbol Libary:R")
 		(at 67.31 45.72 270)
 		(mirror x)
 		(unit 1)
@@ -4100,7 +4100,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:R_0603_1608Metric"
 			(at 67.31 47.498 90)
 			(effects
 				(font
@@ -4187,7 +4187,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 140.97 144.78 0)
 		(mirror y)
 		(unit 1)
@@ -4255,8 +4255,7 @@
 		)
 	)
 	(symbol
-		(lib_name "C_2")
-		(lib_id "ExtraGoodGenerics:C")
+		(lib_id "Project Symbol Libary:C_2")
 		(at 76.2 176.53 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4282,7 +4281,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:C_0603_1608Metric"
 			(at 77.1652 180.34 0)
 			(effects
 				(font
@@ -4377,7 +4376,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "Project Symbol Libary:+5V")
 		(at 105.41 55.88 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4443,7 +4442,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "Project Symbol Libary:+3V3")
 		(at 152.4 27.94 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4509,8 +4508,7 @@
 		)
 	)
 	(symbol
-		(lib_name "C_1")
-		(lib_id "ExtraGoodGenerics:C")
+		(lib_id "Project Symbol Libary:C_1")
 		(at 76.2 157.48 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4536,7 +4534,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:C_0603_1608Metric"
 			(at 77.1652 161.29 0)
 			(effects
 				(font
@@ -4631,7 +4629,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ExtraGoodGenerics:C")
+		(lib_id "Project Symbol Libary:C")
 		(at 137.16 34.29 0)
 		(mirror y)
 		(unit 1)
@@ -4658,7 +4656,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Project Footprint Library:C_0805_2012Metric"
 			(at 136.1948 38.1 0)
 			(effects
 				(font
@@ -4753,7 +4751,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "Project Symbol Libary:+3V3")
 		(at 140.97 134.62 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -4819,7 +4817,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 87.63 92.71 0)
 		(mirror y)
 		(unit 1)
@@ -4887,7 +4885,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 76.2 180.34 0)
 		(mirror y)
 		(unit 1)
@@ -4955,7 +4953,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 76.2 161.29 0)
 		(mirror y)
 		(unit 1)
@@ -5023,7 +5021,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ExtraGoodGenerics:C")
+		(lib_id "Project Symbol Libary:C")
 		(at 152.4 34.29 0)
 		(mirror y)
 		(unit 1)
@@ -5051,7 +5049,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:C_0603_1608Metric"
 			(at 151.4348 38.1 0)
 			(effects
 				(font
@@ -5146,8 +5144,7 @@
 		)
 	)
 	(symbol
-		(lib_name "C_2")
-		(lib_id "ExtraGoodGenerics:C")
+		(lib_id "Project Symbol Libary:C_2")
 		(at 76.2 69.85 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5173,7 +5170,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:C_0603_1608Metric"
 			(at 77.1652 73.66 0)
 			(effects
 				(font
@@ -5268,7 +5265,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ExtraGoodGenerics:C")
+		(lib_id "Project Symbol Libary:C")
 		(at 140.97 140.97 0)
 		(mirror y)
 		(unit 1)
@@ -5296,7 +5293,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:C_0603_1608Metric"
 			(at 140.0048 144.78 0)
 			(effects
 				(font
@@ -5391,7 +5388,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CUSTOM_Library:BAT54BRW")
+		(lib_id "Project Symbol Libary:BAT54BRW")
 		(at 96.52 163.83 0)
 		(unit 2)
 		(exclude_from_sim no)
@@ -5416,7 +5413,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Project Footprint Library:SOT-363_SC-70-6"
 			(at 98.425 160.655 0)
 			(effects
 				(font
@@ -5490,7 +5487,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CUSTOM_Library:BAT54BRW")
+		(lib_id "Project Symbol Libary:BAT54BRW")
 		(at 96.52 91.44 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5515,7 +5512,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Project Footprint Library:SOT-363_SC-70-6"
 			(at 98.425 88.265 0)
 			(effects
 				(font
@@ -5589,7 +5586,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CUSTOM_Library:BAT54BRW")
+		(lib_id "Project Symbol Libary:BAT54BRW")
 		(at 96.52 38.1 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5614,7 +5611,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Project Footprint Library:SOT-363_SC-70-6"
 			(at 98.425 34.925 0)
 			(effects
 				(font
@@ -5688,7 +5685,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "Project Symbol Libary:+5V")
 		(at 105.41 90.17 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5754,7 +5751,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "Project Symbol Libary:+5V")
 		(at 105.41 109.22 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5820,7 +5817,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+BATT")
+		(lib_id "Project Symbol Libary:+BATT")
 		(at 243.84 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -5885,7 +5882,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 243.84 138.43 0)
 		(mirror y)
 		(unit 1)
@@ -5953,7 +5950,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 76.2 127 0)
 		(mirror y)
 		(unit 1)
@@ -6021,8 +6018,7 @@
 		)
 	)
 	(symbol
-		(lib_name "C_1")
-		(lib_id "ExtraGoodGenerics:C")
+		(lib_id "Project Symbol Libary:C_1")
 		(at 76.2 104.14 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6048,7 +6044,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:C_0603_1608Metric"
 			(at 77.1652 107.95 0)
 			(effects
 				(font
@@ -6143,7 +6139,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 121.92 55.88 0)
 		(mirror y)
 		(unit 1)
@@ -6211,7 +6207,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SRV05-4")
+		(lib_id "Project Symbol Libary:SRV05-4")
 		(at 243.84 125.73 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6237,7 +6233,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "Project Footprint Library:SOT-23-6"
 			(at 261.62 137.16 0)
 			(effects
 				(font
@@ -6292,7 +6288,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+BATT")
+		(lib_id "Project Symbol Libary:+BATT")
 		(at 243.84 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6357,7 +6353,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 87.63 146.05 0)
 		(mirror y)
 		(unit 1)
@@ -6425,7 +6421,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "Project Symbol Libary:+5V")
 		(at 105.41 143.51 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6491,7 +6487,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ExtraGoodGenerics:C")
+		(lib_id "Project Symbol Libary:C")
 		(at 140.97 87.63 0)
 		(mirror y)
 		(unit 1)
@@ -6519,7 +6515,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:C_0603_1608Metric"
 			(at 140.0048 91.44 0)
 			(effects
 				(font
@@ -6614,7 +6610,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 140.97 91.44 0)
 		(mirror y)
 		(unit 1)
@@ -6682,7 +6678,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CUSTOM_Library:74LVC2G17_Smp.")
+		(lib_id "Project Symbol Libary:74LVC2G17_Smp.")
 		(at 121.92 101.6 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6708,7 +6704,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "Project Footprint Library:SOT-23-6"
 			(at 121.92 101.6 0)
 			(effects
 				(font
@@ -6781,7 +6777,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CUSTOM_Library:BAT54BRW")
+		(lib_id "Project Symbol Libary:BAT54BRW")
 		(at 96.52 144.78 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -6806,7 +6802,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Project Footprint Library:SOT-363_SC-70-6"
 			(at 98.425 141.605 0)
 			(effects
 				(font
@@ -6880,7 +6876,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CUSTOM_Library:BAT54BRW")
+		(lib_id "Project Symbol Libary:BAT54BRW")
 		(at 96.52 110.49 0)
 		(unit 2)
 		(exclude_from_sim no)
@@ -6905,7 +6901,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Project Footprint Library:SOT-363_SC-70-6"
 			(at 98.425 107.315 0)
 			(effects
 				(font
@@ -6979,7 +6975,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
+		(lib_id "Project Symbol Libary:+5V")
 		(at 105.41 162.56 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7045,7 +7041,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 76.2 107.95 0)
 		(mirror y)
 		(unit 1)
@@ -7113,7 +7109,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CUSTOM_Library:74LVC2G17_Smp.")
+		(lib_id "Project Symbol Libary:74LVC2G17_Smp.")
 		(at 121.92 154.94 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7139,7 +7135,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "Project Footprint Library:SOT-23-6"
 			(at 121.92 154.94 0)
 			(effects
 				(font
@@ -7212,7 +7208,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 152.4 40.64 0)
 		(mirror y)
 		(unit 1)
@@ -7280,7 +7276,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
+		(lib_id "Project Symbol Libary:+3V3")
 		(at 140.97 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7346,7 +7342,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 243.84 63.5 0)
 		(mirror y)
 		(unit 1)
@@ -7414,7 +7410,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CUSTOM_Library:74LVC2G17_Smp.")
+		(lib_id "Project Symbol Libary:74LVC2G17_Smp.")
 		(at 121.92 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7440,7 +7436,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "Project Footprint Library:SOT-23-6"
 			(at 121.92 48.26 0)
 			(effects
 				(font
@@ -7513,7 +7509,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ExtraGoodGenerics:R")
+		(lib_id "Project Symbol Libary:R")
 		(at 67.31 171.45 270)
 		(mirror x)
 		(unit 1)
@@ -7538,7 +7534,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:R_0603_1608Metric"
 			(at 67.31 173.228 90)
 			(effects
 				(font
@@ -7625,7 +7621,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 121.92 162.56 0)
 		(mirror y)
 		(unit 1)
@@ -7693,7 +7689,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ExtraGoodGenerics:R")
+		(lib_id "Project Symbol Libary:R")
 		(at 67.31 152.4 270)
 		(mirror x)
 		(unit 1)
@@ -7718,7 +7714,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:R_0603_1608Metric"
 			(at 67.31 154.178 90)
 			(effects
 				(font
@@ -7805,8 +7801,7 @@
 		)
 	)
 	(symbol
-		(lib_name "C_2")
-		(lib_id "ExtraGoodGenerics:C")
+		(lib_id "Project Symbol Libary:C_2")
 		(at 76.2 123.19 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7832,7 +7827,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:C_0603_1608Metric"
 			(at 77.1652 127 0)
 			(effects
 				(font
@@ -7927,7 +7922,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 87.63 39.37 0)
 		(mirror y)
 		(unit 1)
@@ -7995,7 +7990,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ExtraGoodGenerics:R")
+		(lib_id "Project Symbol Libary:R")
 		(at 67.31 99.06 270)
 		(mirror x)
 		(unit 1)
@@ -8020,7 +8015,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:R_0603_1608Metric"
 			(at 67.31 100.838 90)
 			(effects
 				(font
@@ -8107,7 +8102,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 87.63 111.76 0)
 		(mirror y)
 		(unit 1)
@@ -8175,7 +8170,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Power_Protection:SRV05-4")
+		(lib_id "Project Symbol Libary:SRV05-4")
 		(at 243.84 50.8 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8201,7 +8196,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "Project Footprint Library:SOT-23-6"
 			(at 261.62 62.23 0)
 			(effects
 				(font
@@ -8256,7 +8251,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CUSTOM_Library:BAT54BRW")
+		(lib_id "Project Symbol Libary:BAT54BRW")
 		(at 96.52 57.15 0)
 		(unit 2)
 		(exclude_from_sim no)
@@ -8281,7 +8276,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+		(property "Footprint" "Project Footprint Library:SOT-363_SC-70-6"
 			(at 98.425 53.975 0)
 			(effects
 				(font
@@ -8355,7 +8350,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 76.2 54.61 0)
 		(mirror y)
 		(unit 1)
@@ -8423,7 +8418,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ExtraGoodGenerics:R")
+		(lib_id "Project Symbol Libary:R")
 		(at 67.31 118.11 270)
 		(mirror x)
 		(unit 1)
@@ -8448,7 +8443,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:R_0603_1608Metric"
 			(at 67.31 119.888 90)
 			(effects
 				(font
@@ -8535,8 +8530,7 @@
 		)
 	)
 	(symbol
-		(lib_name "C_1")
-		(lib_id "ExtraGoodGenerics:C")
+		(lib_id "Project Symbol Libary:C_1")
 		(at 76.2 50.8 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8562,7 +8556,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Project Footprint Library:C_0603_1608Metric"
 			(at 77.1652 54.61 0)
 			(effects
 				(font
@@ -8657,7 +8651,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 87.63 58.42 0)
 		(mirror y)
 		(unit 1)
@@ -8725,7 +8719,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 76.2 73.66 0)
 		(mirror y)
 		(unit 1)

@@ -1,0 +1,232 @@
+(footprint "SW_Push_1P1T_NO_CK_KSC6xxG"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Tactile switch, 6.2x6.25 mm, H7.7 mm, gullwing leads, https://www.ckswitches.com/media/1972/ksc6.pdf")
+	(tags "CK C&K SPST")
+	(property "Reference" "REF**"
+		(at 2.55 6.05 90)
+		(layer "F.SilkS")
+		(uuid "2c88c871-1a1e-4827-af15-fcb2d14aa54b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_Push"
+		(at 0 -4.23 0)
+		(layer "F.Fab")
+		(uuid "264f17b7-8939-496d-8729-7a69078ec960")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "~"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e7acd32-b8fc-45af-a3c3-552c8b77c434")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Push button switch, generic, two pins"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1f112b7e-ae54-48aa-9d94-af31e2be265b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "KSC351G LFS"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "88e01172-2542-4287-ac89-42a7e4f7a63a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.21 -3.235)
+		(end -3.21 -2.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "defb9f69-47dd-453c-8aa6-990df0f2d4ee")
+	)
+	(fp_line
+		(start -3.21 -1.2)
+		(end -3.21 1.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5532f720-be5a-454e-8656-ec88ab9bc58d")
+	)
+	(fp_line
+		(start -3.21 2.8)
+		(end -3.21 3.235)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d0d7bc5c-bfe9-4935-9e3c-9b5287776905")
+	)
+	(fp_line
+		(start -3.21 3.235)
+		(end 3.21 3.235)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c7b634d5-98fa-4fad-b050-1d63309d51d2")
+	)
+	(fp_line
+		(start 3.21 -3.235)
+		(end -3.21 -3.235)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "57f9f952-814a-42cc-a160-baf8a0a296cb")
+	)
+	(fp_line
+		(start 3.21 -2.8)
+		(end 3.21 -3.235)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "446f6951-a71d-44a0-a071-905f01ca5688")
+	)
+	(fp_line
+		(start 3.21 1.2)
+		(end 3.21 -1.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "da6f8504-fd4e-4ba1-85ed-c54308e5d627")
+	)
+	(fp_line
+		(start 3.21 3.235)
+		(end 3.21 2.93)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1803cd2d-6dee-4401-b3ee-a7bbb03d1924")
+	)
+	(fp_rect
+		(start -6.25 -3.38)
+		(end 6.25 3.38)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "001341d8-9201-4849-8df6-46a0706ad9f6")
+	)
+	(fp_rect
+		(start -3.1 -3.125)
+		(end 3.1 3.125)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "636a79f8-1c46-46f8-b2da-f160c5971c55")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.475 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "68b303c7-ac60-4ee5-ad65-4daa9a4de847")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "2352e5f4-ac27-4c00-b39b-cf6bd248d923")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -4.45 -2)
+		(size 3.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "91db5264-8875-4925-9fdb-14f2fc220120")
+	)
+	(pad "1" smd roundrect
+		(at 4.45 -2)
+		(size 3.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "7f597109-9199-4f26-a046-78e779be7a82")
+	)
+	(pad "2" smd roundrect
+		(at -4.45 2)
+		(size 3.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "0b9ba96a-8516-4729-903c-2f5385ba113f")
+	)
+	(pad "2" smd roundrect
+		(at 4.45 2)
+		(size 3.1 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "11e9f77a-730c-48ae-99e6-b3a1548547ac")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_NO_CK_KSC6xxG.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

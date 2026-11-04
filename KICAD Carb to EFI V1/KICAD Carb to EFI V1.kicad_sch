@@ -12,114 +12,7 @@
 		(comment 1 "Author: Leonardo D. Kwasnik")
 	)
 	(lib_symbols
-		(symbol "Mechanical:MountingHole_Pad"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(property "Reference" "H"
-				(at 0 6.35 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MountingHole_Pad"
-				(at 0 4.445 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Mounting Hole with connection"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "mounting hole"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "MountingHole*Pad*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "MountingHole_Pad_0_1"
-				(circle
-					(center 0 1.27)
-					(radius 1.27)
-					(stroke
-						(width 1.27)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "MountingHole_Pad_1_1"
-				(pin input line
-					(at 0 -2.54 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+BATT"
+		(symbol "Project Symbol Libary:+BATT"
 			(power)
 			(pin_numbers
 				(hide yes)
@@ -244,7 +137,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:GND"
+		(symbol "Project Symbol Libary:GND"
 			(power)
 			(pin_numbers
 				(hide yes)
@@ -345,7 +238,114 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:VAA"
+		(symbol "Project Symbol Libary:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Project Symbol Libary:VAA"
 			(power)
 			(pin_numbers
 				(hide yes)
@@ -678,10 +678,6 @@
 		(uuid "dd8620d8-d854-48eb-a09a-36cefe53335b")
 	)
 	(no_connect
-		(at 335.28 190.5)
-		(uuid "de542d62-565f-4f9a-8998-a3cce6a1e0f3")
-	)
-	(no_connect
 		(at 63.5 97.79)
 		(uuid "defb3473-f4d5-4555-a8fd-f7b3230d1c59")
 	)
@@ -796,6 +792,16 @@
 			(type default)
 		)
 		(uuid "0536fc8a-1988-43fa-82b0-1220d302cf9c")
+	)
+	(wire
+		(pts
+			(xy 335.28 190.5) (xy 340.36 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0571de4a-424a-45a8-a633-cc94a6087782")
 	)
 	(wire
 		(pts
@@ -2949,8 +2955,30 @@
 			)
 		)
 	)
+	(global_label "MCU_PWR_HOLD"
+		(shape output)
+		(at 340.36 190.5 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fd3d6764-b2c7-446c-975f-782ca757b7d1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 358.2828 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(symbol
-		(lib_id "power:GND")
+		(lib_id "Project Symbol Libary:GND")
 		(at 266.7 281.94 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3017,7 +3045,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
+		(lib_id "Project Symbol Libary:MountingHole_Pad")
 		(at 254 276.86 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3045,7 +3073,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
+		(property "Footprint" "Project Footprint Library:MountingHole_2.7mm_M2.5_Pad_Via"
 			(at 254 276.86 0)
 			(effects
 				(font
@@ -3085,7 +3113,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
+		(lib_id "Project Symbol Libary:MountingHole_Pad")
 		(at 266.7 276.86 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3113,7 +3141,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
+		(property "Footprint" "Project Footprint Library:MountingHole_2.7mm_M2.5_Pad_Via"
 			(at 266.7 276.86 0)
 			(effects
 				(font
@@ -3153,7 +3181,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
+		(lib_id "Project Symbol Libary:MountingHole_Pad")
 		(at 242.57 276.86 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3181,7 +3209,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
+		(property "Footprint" "Project Footprint Library:MountingHole_2.7mm_M2.5_Pad_Via"
 			(at 242.57 276.86 0)
 			(effects
 				(font
@@ -3221,7 +3249,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+BATT")
+		(lib_id "Project Symbol Libary:+BATT")
 		(at 57.15 67.31 0)
 		(mirror y)
 		(unit 1)
@@ -3287,7 +3315,7 @@
 		)
 	)
 	(symbol
-		(lib_id "power:VAA")
+		(lib_id "Project Symbol Libary:VAA")
 		(at 57.15 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3353,7 +3381,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole_Pad")
+		(lib_id "Project Symbol Libary:MountingHole_Pad")
 		(at 231.14 276.86 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -3381,7 +3409,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5_Pad_Via"
+		(property "Footprint" "Project Footprint Library:MountingHole_2.7mm_M2.5_Pad_Via"
 			(at 231.14 276.86 0)
 			(effects
 				(font
